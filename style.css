@@ -1,0 +1,81 @@
+/* Warna dasar seluruh halaman */
+body {
+    background-color: #007bff; /* biru Bootstrap */
+    color: black;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #0056b3 !important; /* biru lebih gelap */
+}
+
+.navbar-brand,
+.nav-link {
+    color: white !important;
+    font-weight: 500;
+}
+
+.nav-link:hover {
+    color: yellow !important;
+}
+
+/* Jumbotron */
+.jumbotron {
+    background-color: #007bff;
+    color: black;
+    padding-top: 4rem;
+    padding-bottom: 4rem;
+}
+
+/* Biodata */
+#biodata {
+    background-color: #007bff;
+    color: black;
+}
+
+.list-group-item {
+    background-color: #cce0ff;
+    color: black;
+    border: none;
+}
+
+/* Galery */
+#galery {
+    background-color: #3399ff !important;
+    color: black;
+}
+
+
+
+#galery img {
+    height: 400px; /* atur tinggi gambar */
+    object-fit: cover; /* biar gambar nggak gepeng */
+    border-radius: 10px; /* opsional, biar sudutnya agak melengkung */
+}
+
+
+
+/* Kontak */
+#kontak {
+    background-color: #007bff;
+    color: black;
+}
+
+.social-icon a i {
+    font-size: 45px;
+    transition: 0.3s;
+}
+
+.social-icon a i:hover {
+    transform: scale(1.2);
+    color: white;
+}
+
+/* Footer */
+footer {
+    background-color: #004080;
+    color: black;
+    font-weight: 500;
+    border-top: 2px solid white;
+}
